@@ -1,0 +1,43 @@
+ul{
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin-left: 1080px;
+    margin-top: -20px;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+.ctrelca{
+    margin-left: 950px;
+    margin-top: -70px;
+}
+.baner{
+    margin-left: 200px;
+}
+.prg{
+    margin-left: 200px;
+}
+.slova{
+    margin-left: 200px;
+}
+.logo{
+    margin-left: 200px;
+}
+.new{
+    margin-left: 200px;
+}
+.login
+{
+    margin-left: 200px;
+}
+.end{
+    margin-left:200px ;
+}
+body{
+    background-color: bisque;
+}
